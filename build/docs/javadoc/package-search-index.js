@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"io.github.stg17.cyberslash"},{"l":"io.github.stg17.cyberslash.lwjgl3"}];updateSearchResults();

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="tests.CharacterTest" tests="18" skipped="0" failures="0" errors="0" timestamp="2025-11-24T15:27:54.563Z" hostname="Pc-edgar" time="0.961">
+  <properties/>
+  <testcase name="testGetPosition()" classname="tests.CharacterTest" time="0.846"/>
+  <testcase name="testGetLevel()" classname="tests.CharacterTest" time="0.004"/>
+  <testcase name="testGetWidth()" classname="tests.CharacterTest" time="0.002"/>
+  <testcase name="testGetHp()" classname="tests.CharacterTest" time="0.002"/>
+  <testcase name="testKill()" classname="tests.CharacterTest" time="0.003"/>
+  <testcase name="testMove()" classname="tests.CharacterTest" time="0.007"/>
+  <testcase name="testGetVelocity()" classname="tests.CharacterTest" time="0.004"/>
+  <testcase name="testMoveNegativeDirection()" classname="tests.CharacterTest" time="0.004"/>
+  <testcase name="testVelocityPersistence()" classname="tests.CharacterTest" time="0.004"/>
+  <testcase name="testCharacterInitialization()" classname="tests.CharacterTest" time="0.009"/>
+  <testcase name="testCharacterWithDifferentStats()" classname="tests.CharacterTest" time="0.005"/>
+  <testcase name="testMoveDiagonal()" classname="tests.CharacterTest" time="0.003"/>
+  <testcase name="testGetHeight()" classname="tests.CharacterTest" time="0.002"/>
+  <testcase name="testGetSprite()" classname="tests.CharacterTest" time="0.002"/>
+  <testcase name="testMoveUp()" classname="tests.CharacterTest" time="0.003"/>
+  <testcase name="testUpdate()" classname="tests.CharacterTest" time="0.03"/>
+  <testcase name="testUpdateMultipleTimes()" classname="tests.CharacterTest" time="0.002"/>
+  <testcase name="testGetMoveSpeed()" classname="tests.CharacterTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[WARNING: A Java agent has been loaded dynamically (/home/zorg/.gradle/caches/modules-2/files-2.1/net.bytebuddy/byte-buddy-agent/1.14.10/90ed94ac044ea8953b224304c762316e91fd6b31/byte-buddy-agent-1.14.10.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>
